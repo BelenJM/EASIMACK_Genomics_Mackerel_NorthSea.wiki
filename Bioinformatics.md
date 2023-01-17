@@ -292,6 +292,11 @@ with open(infile, 'r') as data, open(outfile, 'w') as outfile:
 outfile.close()
 ```
 
+Append the first part of the yaml file with the second part (the names and paths of the input FASTQ files for each individual):
+```
+cat prueba tail_yaml_alans > paleo_final_alan.yaml
+```
+
 Once we have prepared the yaml file needed by Paleomix, we run Paleomix using:
 ```
 # Load all required modules for the job
