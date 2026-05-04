@@ -294,7 +294,7 @@ outfile.close()
 
 Append the first part of the yaml file with the second part (the names and paths of the input FASTQ files for each individual):
 ```
-cat prueba tail_yaml_alans > paleo_final_alan.yaml
+cat head_final_newGenome_yaml tail_yaml > paleo_lib01.yaml
 ```
 
 Once we have prepared the yaml file needed by Paleomix, we run Paleomix using:
